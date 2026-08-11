@@ -1,0 +1,4 @@
+{
+  "name": "preview-app",
+  "environment": "pull-request"
+}
